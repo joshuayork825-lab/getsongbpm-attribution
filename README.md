@@ -1,2 +1,3 @@
-# getsongbpm-attribution
-Public attribution page for GetSongBPM music metadata.
+# GetSongBPM Attribution
+
+Music metadata provided by [GetSongBPM](https://getsongbpm.com/).
